@@ -1,0 +1,5 @@
+# 12/2/2026
+p = 50, everything else = 0
+having d value leads to jittering
+0.1 deadband works
+s value seems to give phantom inputs
