@@ -1,0 +1,10 @@
+trying to work intake in python
+rev is robotpy.rev
+
+Cool 3d-printed mini robots!!!
+
+we think code isn't properly deploying
+  commented out sections still work
+  illegal "stop" command causes error while compiling but not while bot is running
+
+terminal complaining about not being able to configure binding
